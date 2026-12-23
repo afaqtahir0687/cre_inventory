@@ -1,0 +1,298 @@
+1 Seat Selected
+1. Passenger Information & Seat Assignment
+1. Select Trip & Choose Seat Number
+1. Trip Details & Bus Configuration
+2. Hotel & Accommodation Partner (Optional)
+2. Package Option & Hotel Accommodation
+2. Passenger Identification & Contact
+2. Passenger Personal Information
+3. Package & Hotel Accommodation
+Active Umrah Trips
+Active Umrah Trips & Bus Fleet
+All registered passenger tickets
+Allocated Coach Seat
+Allocated Seat
+Allocated Seat Number
+Allocated Seat Numbers
+Allocated Seat(s)
+Are you sure you want to cancel this booking and free Seat #:seat for other passengers?
+Are you sure you want to cancel this booking and free the seat?
+Are you sure you want to delete this trip?
+Available Seat
+Back Row (5 Seats)
+Modules (Umrah, Travel, Signage, Invoices) will be automatically configured for your industry.
+Madinah historical Ziyarat tour is optional with separate charges of SAR 10 per passenger.
+Balance Due at Bus / المتبقي للتحصيل عند الحافلة
+Boarding Pass & Travel Voucher
+Book Bus Seat
+Book First Seat
+Book Passenger
+Book Passenger Seat
+Book Umrah Bus Seat
+Book a Seat
+Book a Seat Now
+Book an Umrah seat or schedule a new trip to get started.
+Booking :ref cancelled. Seat #:seat is now available for other passengers.
+Booking Reference
+Booking Reference / رقم الحجز
+Booking cancelled and seat released successfully.
+Bus / Coach Name
+Bus Coach Seat Ticket (Seat #:seat)
+Bus Coach Seat Tickets (Seats: :seats - :count Passengers)
+Bus Fleet Name / Model
+Bus Only
+Bus Operator
+Bus Plate / Reg #
+Bus Plate Number
+Bus Seat Layout
+Bus Seat Ticket Fare
+Bus transportation ticket price per passenger.
+Cancel Booking & Release Seat #:seat
+Cancelled (Frees Seat)
+Cannot delete trip because it has confirmed passenger bookings. Please cancel bookings first.
+Cannot delete trip with active passenger bookings.
+Change seat number if passenger requested seat switch.
+Click a Seat Below
+Click any green seat to book passenger
+Coach Bus
+Coach Bus Occupancy
+Coach Fleet
+Coach Fleet / الحافلة
+Coach Fleet Roster
+Collect at Bus
+Complete Package (With Hotel)
+Complete Package (With Hotel) *
+Configure a new travel route, assign luxury coach bus with 49 seats, and set pricing packages.
+Confirm & Book Seat #
+Confirmed (Active Seat Lock)
+Confirmed Passenger Manifest
+Confirmed Pilgrims
+Confirmed Seat
+Create New Umrah / Bus Trip
+Create Umrah & Bus Trip
+Create your first Umrah trip or luxury coach bus route to begin reserving seats and registering pilgrims.
+Current Seat #:seat
+Custom insulated travel tumblers, ceramic mugs, and bottles
+Days Trip
+Departure / موعد الرحلة
+Designated Hotel
+Direct Passenger (Auto Registered)
+Direct Passenger (No CRM link)
+Double Sharing
+Double Sharing (2 Beds)
+Double Sharing (ثنائي)
+Double sharing
+Driver Seat
+Each passenger is entitled to 1 standard check-in baggage and 1 hand luggage carry-on.
+Edit Passenger Booking
+Edit Trip
+Enter individual passenger name, gender, and ID/Iqama for each allocated seat.
+Extra / Visa Charges
+Fare Only (Without Hotel)
+Front of Coach (Driver Cabin)
+Full Package With Hotel
+Full Package With Hotel Included
+Hotel & Accommodation Expense
+Hotel & Accommodations
+Hotel / Accommodation Expense
+Hotel Accommodation
+Hotel Accommodation Expense
+Hotel Accommodation Partner
+Hotel Name
+Hotel Name in Makkah / Madinah
+Hotel Nights
+Hotel Star Rating
+Hotel in Makkah / Madinah
+Hotel:
+Important Passenger Guidelines
+Important Passenger Guidelines / تعليمات هامة للمسافرين
+Includes bus seat ticket plus hotel stay in Makkah/Madinah.
+Includes coach seat transport only. Passenger arranges own accommodation.
+Includes round-trip 49-seat coach transport plus confirmed hotel accommodation in Makkah / Madinah.
+Includes seat ticket + hotel stay.
+Interactive 49-Seat Bus Layout
+Invalid seat number selected.
+Live 49-seat coach occupancy and departure schedule
+Luxury Coach
+Luxury Coach Bus
+Luxury Executive Coach
+Main Passenger Aisle
+Manage passenger manifests, allocated 49-seat coach reservations, package hotels, and boarding pass vouchers.
+Multi-Branch Passenger & Revenue Distribution (Fleet Shared Pooling)
+New / Walk-in Passenger
+New Seat Booking
+New Umrah Trip
+No Hotel
+No Passenger Bookings Found
+No active Umrah trips scheduled yet.
+No passenger bookings recorded yet.
+No passengers booked yet for this coach trip.
+No seats booked yet for this trip.
+Official Passenger Ticket
+Official Umrah Boarding Pass
+Official Umrah Boarding Pass & Travel Voucher
+Official Umrah Coach Pass
+Original Iqama/Passport with Umrah Permit
+Original national ID, Iqama or valid Passport with Umrah visa is strictly mandatory.
+Original national ID, Iqama or valid Passport with active Umrah permit is strictly mandatory.
+PASSENGER TICKET & BOARDING PASS
+Passenger
+Passenger & Travel Details
+Passenger / Seat
+Passenger / Special Notes
+Passenger / الراكب
+Passenger Bookings
+Passenger Details
+Passenger Details per Seat
+Passenger Full Name *
+Passenger ID
+Passenger Info
+Passenger Information & Seat Assignment
+Passenger List
+Passenger Manifest
+Passenger Manifest (Confirmed Travelers)
+Passenger Name
+Passenger Name / اسم الراكب
+Passenger Names per Allocated Seat
+Passenger Ticket
+Passenger Travel Voucher
+Passenger arranged independent accommodation.
+Passenger handles their own accommodation; bus travel only.
+Pilgrims with locked seats
+Please arrive at the bus terminal at least 60 minutes prior to scheduled coach departure.
+Please arrive at the coach departure terminal at least 60 minutes prior to scheduled departure.
+Please switch to an active shop before creating a trip.
+Price With Hotel
+Price Without Hotel
+Private Room (غرفة خاصة)
+Quad Sharing
+Quad Sharing (4 Beds)
+Quad Sharing (رباعي)
+Quad sharing
+Ready for passenger boarding
+Recent Passenger Bookings
+Registered Pilgrims & Clients
+Schedule First Trip
+Schedule First Umrah Trip
+Schedule New Trip
+Schedule Umrah Trip
+Scheduled Trip
+Scheduled Trip / Route
+Scheduled Trip / Route *
+Scheduled coach bus routes
+Search Trip, Route, Code...
+Search passenger name, booking ref, phone, ID/passport...
+Seat
+Seat #
+Seat # / رقم المقعد
+Seat #:seat
+Seat #:seat has been successfully booked for :name!
+Seat #:seat is already booked by :name! Please choose another seat.
+Seat #:seat is already booked for this trip by :name (:ref). Please choose another seat.
+Seat Booking
+Seat Bookings
+Seat Fare Only
+Seat Fare Only (Without Hotel)
+Seat Fare Only (Without Hotel) *
+Seat Layout & Roster
+Seat Number
+Seat Number (1-49) *
+Seat Occupancy
+Seat Only
+Seat Only (Bus Travel)
+Seat Only (Transportation Only)
+Seat Only (Without Hotel)
+Seat allocations, hotel packages, and boarding pass actions
+Seat booked successfully
+Seat is already booked by another passenger.
+Seat(s)
+Select a Seat on Bus Layout
+Select trip, pick an available seat on the interactive bus layout, and register passenger details.
+Selected Seat
+Set rates for travel seat fare alone vs complete package with hotel accommodations.
+Single Private Room
+Standard passenger coach has 49 seats.
+Thank you for choosing :name. May Allah accept your Umrah!
+Thank you for traveling with us. May your Umrah be accepted!
+Thank you for traveling with us. Verified Official Travel Voucher.
+Transport Only (Without Hotel)
+Travel & Umrah
+Travel Balance Due
+Travel Bus Fare
+Travel Bus Fare *
+Travel Guidelines
+Travel Only:
+Travel, Umrah & Tourism
+Trip
+Trip & Route
+Trip / Route
+Trip Bookings
+Trip Code
+Trip Code / رمز الرحلة
+Trip Code:
+Trip Details
+Trip Details & 49-Seat Bus Allocation
+Trip Overview / Description
+Trip Route
+Trip Status
+Trip Status *
+Trip Title / Route Headline
+Trip created successfully
+Trip created successfully! You can now book passenger seats.
+Trip deleted successfully
+Trip deleted successfully!
+Trip details updated successfully!
+Trip removed successfully.
+Trip successfully scheduled!
+Trip updated successfully
+Trip updated successfully!
+Triple Sharing
+Triple Sharing (3 Beds)
+Triple Sharing (ثلاثي)
+Triple sharing
+Trips & Seat Booking
+Umrah & Bus Seat Bookings
+Umrah & Bus Travel Trips
+Umrah & Travel Agency
+Umrah & Travel Trips
+Umrah Trips
+Umrah, Travel & Tourism Agency
+Update Trip
+Valid for Single Umrah Journey
+Verified Official Travel Voucher
+View 49-Seat Layout
+View Seat Layout
+Visual Bus Map (49 Seats)
+With Hotel
+With Hotel (Full Package)
+With Hotel Included
+With Hotel:
+e.g. Makkah & Madinah 10-Days Executive Umrah
+e.g. Makkah Al-Mukarramah, Madinah
+e.g. Needs front seat, travelling with family, wheelchair request...
+e.g. Swissôtel Makkah
+e.g. VIP Luxury Coach Bus
+passengers registered on this bus
+Salesman
+Agent
+Salesman / Agent
+Salesman / Agent / البائع أو مسؤول الحجز
+Salesman / مسؤول الحجز
+Salesman Phone
+Salesman Phone / هاتف البائع
+Booking Agent / Salesman
+Booking Agent / البائع
+Agent / البائع
+Hotel Address
+Hotel Address / Location
+Hotel Address / Location in Makkah / Madinah
+Hotel Address / عنوان الفندق
+Hotel / الفندق
+Package & Accommodation / الفندق والإقامة
+Seat Only (Transportation Only / مقعد فقط بدون فندق)
+e.g. Ibrahim Al Khalil Road, Makkah / Near Haram
+e.g. Ibrahim Al Khalil Road, Makkah / Near Clock Tower
+e.g. Salesman Name
+Makkah / Madinah Central Area
+Managing certificates, app privacy manifests, and store review guidelines.
+Managing certificates, app privacy manifests, and store review guidelines
